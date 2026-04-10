@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The EASHINE Story - Where sunlight meets craftsmanship. Learn about our commitment to sustainable, handcrafted coastal furniture.">
+  <title>Our Story - EASHINE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo">
+        <img src="EASHINE logo.png" alt="EASHINE" class="header__logo-img">
+        <span class="header__brand">EASHINE</span>
+      </a>
+      <nav class="header__nav">
+        <a href="collections.html" class="header__nav-link">Shop</a>
+        <a href="collections.html" class="header__nav-link">Collections</a>
+        <a href="story.html" class="header__nav-link is-active">Our Story</a>
+        <a href="contact.html" class="header__nav-link">Contact</a>
+      </nav>
+      <div class="header__actions">
+        <button class="header__action-btn" id="searchToggle" aria-label="Search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        </button>
+        <a href="#" class="header__action-btn" aria-label="Account">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </a>
+        <a href="#" class="header__action-btn" aria-label="Cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="header__cart-count">0</span>
+        </a>
+        <button class="header__menu-btn" id="menuToggle" aria-label="Menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu__overlay" id="menuOverlay"></div>
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-menu__close" id="menuClose" aria-label="Close menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+    <nav class="mobile-menu__nav">
+      <a href="collections.html">Shop</a>
+      <a href="collections.html">Collections</a>
+      <a href="story.html">Our Story</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+
+  <!-- Search Overlay -->
+  <div class="search-overlay" id="searchOverlay">
+    <button class="search-overlay__close" id="searchClose" aria-label="Close search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+    <div class="search-overlay__field">
+      <input type="search" class="search-overlay__input" placeholder="Search..." aria-label="Search products">
+    </div>
+  </div>
+
+  <main>
+    <!-- Story Hero -->
+    <section class="story-hero" style="background-image: url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1920&q=80');">
+      <div class="story-hero__overlay"></div>
+      <div class="story-hero__content">
+        <span class="section__subtitle reveal">Since 2018</span>
+        <h1 class="story-hero__title reveal reveal-delay-1">Our Story</h1>
+        <div class="divider reveal reveal-delay-2"></div>
+      </div>
+    </section>
+
+    <!-- Story: Origins -->
+    <section class="story-section">
+      <div class="story-section__image placeholder-img">
+        <img src="https://images.unsplash.com/photo-1452587925148-ce544e77e70d?auto=format&fit=crop&w=1200&h=800&q=80" alt="EASHINE workshop by the coast" onerror="this.style.display='none'">
+      </div>
+      <div class="story-section__content">
+        <span class="section__subtitle reveal">The Beginning</span>
+        <h2 class="story-section__title reveal reveal-delay-1">Born by the Sea</h2>
+        <p class="story-section__text reveal reveal-delay-2">
+          EASHINE was founded on a simple belief: that the most beautiful furniture
+          comes from understanding light. Our founders, inspired by years spent along
+          the Mediterranean coast, set out to create pieces that capture the warmth
+          and serenity of seaside living.
+        </p>
+        <p class="story-section__text reveal reveal-delay-3">
+          What began as a small workshop in a sunlit barn has grown into a
+          collective of artisans united by a shared reverence for natural materials
+          and time-honored techniques.
+        </p>
+      </div>
+    </section>
+
+    <!-- Story: Craft -->
+    <section class="story-section story-section--reverse">
+      <div class="story-section__image placeholder-img">
+        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85f82e?auto=format&fit=crop&w=1200&h=800&q=80" alt="Artisan hand-carving wood" onerror="this.style.display='none'">
+      </div>
+      <div class="story-section__content">
+        <span class="section__subtitle reveal">The Process</span>
+        <h2 class="story-section__title reveal reveal-delay-1">Slow Craftsmanship</h2>
+        <p class="story-section__text reveal reveal-delay-2">
+          Every EASHINE piece begins with a single plank of sustainably sourced wood,
+          hand-selected for its grain, character, and story. Our artisans spend weeks
+          shaping, carving, and finishing each creation — never rushing, always
+          listening to the material.
+        </p>
+        <p class="story-section__text reveal reveal-delay-3">
+          We believe that the best furniture isn't manufactured — it's raised.
+          Like a wave that takes shape over thousands of miles, our pieces are
+          formed through patience, skill, and an unwavering commitment to excellence.
+        </p>
+      </div>
+    </section>
+
+    <!-- Story: Sustainability -->
+    <section class="story-section">
+      <div class="story-section__image placeholder-img">
+        <img src="https://images.unsplash.com/photo-1515446134809-993c501ca304?auto=format&fit=crop&w=1200&h=800&q=80" alt="Sustainably sourced timber" onerror="this.style.display='none'">
+      </div>
+      <div class="story-section__content">
+        <span class="section__subtitle reveal">Our Promise</span>
+        <h2 class="story-section__title reveal reveal-delay-1">Rooted in Nature</h2>
+        <p class="story-section__text reveal reveal-delay-2">
+          Sustainability isn't an afterthought at EASHINE — it's the foundation.
+          We source exclusively from certified sustainable forests, use zero-VOC
+          finishes, and ensure every offcut finds a second life.
+        </p>
+        <p class="story-section__text reveal reveal-delay-3">
+          Our packaging uses recycled materials, our workshop runs on solar energy,
+          and we plant a tree for every piece sold. Because the coast that inspires
+          us deserves to be protected.
+        </p>
+      </div>
+    </section>
+
+    <!-- Values -->
+    <section class="values">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__subtitle">What Guides Us</span>
+          <h2>Our Values</h2>
+          <div class="divider"></div>
+        </div>
+        <div class="values__grid">
+          <div class="value-card reveal reveal-delay-1">
+            <div class="value-card__icon">
+              <svg width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="10"/><path d="M24 2v6M24 40v6M2 24h6M40 24h6M7.8 7.8l4.2 4.2M36 36l4.2 4.2M7.8 40.2l4.2-4.2M36 12l4.2-4.2"/></svg>
+            </div>
+            <h3 class="value-card__title">Light</h3>
+            <p class="value-card__text">
+              Every design begins with how it catches and plays with natural light,
+              creating pieces that glow from within.
+            </p>
+          </div>
+          <div class="value-card reveal reveal-delay-2">
+            <div class="value-card__icon">
+              <svg width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M24 44s16-10 16-24A16 16 0 0 0 8 20c0 14 16 24 16 24z"/><circle cx="24" cy="20" r="6"/></svg>
+            </div>
+            <h3 class="value-card__title">Craft</h3>
+            <p class="value-card__text">
+              No shortcuts, no compromises. Each piece passes through the hands
+              of master artisans who stake their name on every joint and curve.
+            </p>
+          </div>
+          <div class="value-card reveal reveal-delay-3">
+            <div class="value-card__icon">
+              <svg width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M24 4C12 4 4 14 4 24s8 16 16 20c2-1 4-4 4-8v-3c0-2-1-3-2-4-3-1-5-4-5-7 0-4 3-8 7-8s7 4 7 8c0 3-2 6-5 7-1 1-2 2-2 4v3c0 4 2 7 4 8 8-4 16-10 16-20S36 4 24 4z"/></svg>
+            </div>
+            <h3 class="value-card__title">Nature</h3>
+            <p class="value-card__text">
+              We honor the materials we use by sourcing responsibly and finishing
+              naturally, letting the wood's true character shine through.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <p class="footer__brand">EASHINE</p>
+          <p class="footer__text">Luxury coastal furniture, handcrafted with care.<br>Bathed in light, crafted for life.</p>
+        </div>
+        <div>
+          <h4 class="footer__title">Shop</h4>
+          <ul class="footer__links">
+            <li><a href="collections.html">All Furniture</a></li>
+            <li><a href="collections.html?cat=living-room">Living Room</a></li>
+            <li><a href="collections.html?cat=dining-room">Dining Room</a></li>
+            <li><a href="collections.html?cat=bedroom">Bedroom</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__title">Company</h4>
+          <ul class="footer__links">
+            <li><a href="story.html">Our Story</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="#">Shipping & Returns</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__title">Stay in Touch</h4>
+          <p class="footer__text">Subscribe for exclusive launches and coastal living inspiration.</p>
+          <form class="footer__newsletter" onsubmit="return false;">
+            <input type="email" class="footer__input" placeholder="Your email address" aria-label="Email for newsletter">
+            <button type="submit" class="footer__submit-btn">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2024 EASHINE. All Rights Reserved.</p>
+        <div class="footer__bottom-links">
+          <a href="#">Terms</a>
+          <a href="#">Privacy</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

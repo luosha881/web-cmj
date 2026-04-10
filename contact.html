@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact EASHINE - Get in touch about our handcrafted coastal furniture, custom orders, or showroom visits.">
+  <title>Contact - EASHINE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo">
+        <img src="EASHINE logo.png" alt="EASHINE" class="header__logo-img">
+        <span class="header__brand">EASHINE</span>
+      </a>
+      <nav class="header__nav">
+        <a href="collections.html" class="header__nav-link">Shop</a>
+        <a href="collections.html" class="header__nav-link">Collections</a>
+        <a href="story.html" class="header__nav-link">Our Story</a>
+        <a href="contact.html" class="header__nav-link is-active">Contact</a>
+      </nav>
+      <div class="header__actions">
+        <button class="header__action-btn" id="searchToggle" aria-label="Search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        </button>
+        <a href="#" class="header__action-btn" aria-label="Account">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </a>
+        <a href="#" class="header__action-btn" aria-label="Cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="header__cart-count">0</span>
+        </a>
+        <button class="header__menu-btn" id="menuToggle" aria-label="Menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu__overlay" id="menuOverlay"></div>
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-menu__close" id="menuClose" aria-label="Close menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+    <nav class="mobile-menu__nav">
+      <a href="collections.html">Shop</a>
+      <a href="collections.html">Collections</a>
+      <a href="story.html">Our Story</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+
+  <!-- Search Overlay -->
+  <div class="search-overlay" id="searchOverlay">
+    <button class="search-overlay__close" id="searchClose" aria-label="Close search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+    <div class="search-overlay__field">
+      <input type="search" class="search-overlay__input" placeholder="Search..." aria-label="Search products">
+    </div>
+  </div>
+
+  <main>
+    <!-- Page Banner -->
+    <section class="page-banner" style="background-image: url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1920&q=80');">
+      <div class="page-banner__overlay"></div>
+      <div class="page-banner__content">
+        <span class="section__subtitle reveal">Get in Touch</span>
+        <h1 class="page-banner__title reveal reveal-delay-1">Contact Us</h1>
+        <p class="page-banner__desc reveal reveal-delay-2">We'd love to hear from you</p>
+      </div>
+    </section>
+
+    <!-- Contact Layout -->
+    <section class="section">
+      <div class="container">
+        <div class="contact-layout">
+          <!-- Contact Form -->
+          <div class="reveal">
+            <form id="contactForm" onsubmit="return false;">
+              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+                <div class="form-group">
+                  <label class="form-label" for="firstName">First Name</label>
+                  <input type="text" class="form-input" id="firstName" required>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="lastName">Last Name</label>
+                  <input type="text" class="form-input" id="lastName" required>
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="email">Email</label>
+                <input type="email" class="form-input" id="email" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="subject">Subject</label>
+                <select class="form-select" id="subject">
+                  <option value="">Select a topic</option>
+                  <option value="general">General Inquiry</option>
+                  <option value="order">Order Question</option>
+                  <option value="custom">Custom Order</option>
+                  <option value="showroom">Showroom Visit</option>
+                  <option value="press">Press & Media</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="message">Message</label>
+                <textarea class="form-textarea" id="message" rows="6" required></textarea>
+              </div>
+              <button type="submit" class="btn btn--primary btn--large">Send Message</button>
+            </form>
+          </div>
+
+          <!-- Contact Info -->
+          <div class="contact-info reveal reveal-delay-2">
+            <div class="contact-info__item">
+              <p class="contact-info__label">Showroom</p>
+              <p class="contact-info__value">
+                123 Coastal Avenue<br>
+                Santa Monica, CA 90401<br>
+                United States
+              </p>
+            </div>
+            <div class="contact-info__item">
+              <p class="contact-info__label">Hours</p>
+              <p class="contact-info__value">
+                Monday &ndash; Saturday: 10am &ndash; 6pm<br>
+                Sunday: By appointment
+              </p>
+            </div>
+            <div class="contact-info__item">
+              <p class="contact-info__label">Email</p>
+              <p class="contact-info__value">
+                <a href="mailto:hello@eashine.com" style="color: var(--sage-green);">hello@eashine.com</a>
+              </p>
+            </div>
+            <div class="contact-info__item">
+              <p class="contact-info__label">Phone</p>
+              <p class="contact-info__value">
+                <a href="tel:+13105551234" style="color: var(--sage-green);">+1 (310) 555-1234</a>
+              </p>
+            </div>
+
+            <div class="contact-info__socials">
+              <a href="#" class="contact-info__social" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+              </a>
+              <a href="#" class="contact-info__social" aria-label="Pinterest">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.13 2.52 7.67 6.11 9.17-.08-.75-.16-1.91.03-2.73.17-.73 1.12-4.76 1.12-4.76s-.29-.57-.29-1.42c0-1.33.77-2.33 1.73-2.33.82 0 1.21.61 1.21 1.34 0 .82-.52 2.04-.79 3.18-.22.94.47 1.71 1.4 1.71 1.68 0 2.98-1.77 2.98-4.34 0-2.27-1.63-3.85-3.96-3.85-2.7 0-4.28 2.02-4.28 4.11 0 .81.31 1.69.7 2.16.08.1.09.18.07.28-.07.29-.23.94-.26 1.07-.04.17-.14.21-.32.12-1.18-.55-1.92-2.27-1.92-3.66 0-2.98 2.16-5.71 6.24-5.71 3.27 0 5.82 2.33 5.82 5.45 0 3.25-2.05 5.87-4.9 5.87-.96 0-1.86-.5-2.17-1.09l-.59 2.25c-.21.82-.78 1.84-1.17 2.46.88.27 1.81.42 2.78.42 5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg>
+              </a>
+              <a href="#" class="contact-info__social" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <p class="footer__brand">EASHINE</p>
+          <p class="footer__text">Luxury coastal furniture, handcrafted with care.<br>Bathed in light, crafted for life.</p>
+        </div>
+        <div>
+          <h4 class="footer__title">Shop</h4>
+          <ul class="footer__links">
+            <li><a href="collections.html">All Furniture</a></li>
+            <li><a href="collections.html?cat=living-room">Living Room</a></li>
+            <li><a href="collections.html?cat=dining-room">Dining Room</a></li>
+            <li><a href="collections.html?cat=bedroom">Bedroom</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__title">Company</h4>
+          <ul class="footer__links">
+            <li><a href="story.html">Our Story</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="#">Shipping & Returns</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__title">Stay in Touch</h4>
+          <p class="footer__text">Subscribe for exclusive launches and coastal living inspiration.</p>
+          <form class="footer__newsletter" onsubmit="return false;">
+            <input type="email" class="footer__input" placeholder="Your email address" aria-label="Email for newsletter">
+            <button type="submit" class="footer__submit-btn">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2024 EASHINE. All Rights Reserved.</p>
+        <div class="footer__bottom-links">
+          <a href="#">Terms</a>
+          <a href="#">Privacy</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

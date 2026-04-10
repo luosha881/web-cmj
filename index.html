@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="EASHINE - Luxury handcrafted furniture bathed in light, crafted for life. Coastal-inspired pieces for living room, dining room, and bedroom.">
+  <title>EASHINE - Bathed in Light, Crafted for Life</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo">
+        <img src="EASHINE logo.png" alt="EASHINE" class="header__logo-img">
+        <span class="header__brand">EASHINE</span>
+      </a>
+
+      <nav class="header__nav">
+        <a href="collections.html" class="header__nav-link">Shop</a>
+        <a href="collections.html" class="header__nav-link">Collections</a>
+        <a href="story.html" class="header__nav-link">Our Story</a>
+        <a href="contact.html" class="header__nav-link">Contact</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="header__action-btn" id="searchToggle" aria-label="Search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        </button>
+        <a href="#" class="header__action-btn" aria-label="Account">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </a>
+        <a href="#" class="header__action-btn" aria-label="Cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="header__cart-count">0</span>
+        </a>
+        <button class="header__menu-btn" id="menuToggle" aria-label="Menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu__overlay" id="menuOverlay"></div>
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-menu__close" id="menuClose" aria-label="Close menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+    <nav class="mobile-menu__nav">
+      <a href="collections.html">Shop</a>
+      <a href="collections.html">Collections</a>
+      <a href="story.html">Our Story</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+
+  <!-- Search Overlay -->
+  <div class="search-overlay" id="searchOverlay">
+    <button class="search-overlay__close" id="searchClose" aria-label="Close search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+    <div class="search-overlay__field">
+      <input type="search" class="search-overlay__input" placeholder="Search..." aria-label="Search products">
+    </div>
+  </div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero__bg"></div>
+      <div class="hero__overlay"></div>
+      <div class="hero__content">
+        <h1 class="hero__title">Bathed in Light,<br>Crafted for Life.</h1>
+        <p class="hero__subtitle">Handcrafted Coastal Furniture for Modern Living</p>
+        <div class="hero__cta">
+          <a href="collections.html" class="btn btn--hero">Explore the Collection</a>
+        </div>
+      </div>
+      <div class="hero__scroll-hint">
+        <span>Scroll</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- Shop by Category -->
+    <section class="categories section">
+      <!-- Decorative Sunburst SVG -->
+      <svg class="categories__decor" viewBox="0 0 500 500" fill="none">
+        <circle cx="250" cy="250" r="200" stroke="#C5B382" stroke-width="0.5"/>
+        <circle cx="250" cy="250" r="150" stroke="#C5B382" stroke-width="0.5"/>
+        <circle cx="250" cy="250" r="100" stroke="#C5B382" stroke-width="0.5"/>
+        <g stroke="#C5B382" stroke-width="0.5">
+          <line x1="250" y1="50" x2="250" y2="450"/>
+          <line x1="50" y1="250" x2="450" y2="250"/>
+          <line x1="109" y1="109" x2="391" y2="391"/>
+          <line x1="391" y1="109" x2="109" y2="391"/>
+          <line x1="250" y1="50" x2="391" y2="109" opacity="0.5"/>
+          <line x1="391" y1="109" x2="450" y2="250" opacity="0.5"/>
+          <line x1="450" y1="250" x2="391" y2="391" opacity="0.5"/>
+          <line x1="391" y1="391" x2="250" y2="450" opacity="0.5"/>
+          <line x1="250" y1="450" x2="109" y2="391" opacity="0.5"/>
+          <line x1="109" y1="391" x2="50" y2="250" opacity="0.5"/>
+          <line x1="50" y1="250" x2="109" y2="109" opacity="0.5"/>
+          <line x1="109" y1="109" x2="250" y2="50" opacity="0.5"/>
+        </g>
+      </svg>
+
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__subtitle">Curated Spaces</span>
+          <h2>Shop by Category</h2>
+          <div class="divider"></div>
+        </div>
+
+        <div class="categories__grid">
+          <a href="collections.html?cat=living-room" class="category-card reveal reveal-delay-1">
+            <div class="category-card__image-wrap placeholder-img">
+              <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=600&h=600&q=80" alt="Living Room Furniture"
+                   onerror="this.style.display='none'">
+            </div>
+            <h3 class="category-card__title">Living Room</h3>
+          </a>
+
+          <a href="collections.html?cat=dining-room" class="category-card reveal reveal-delay-2">
+            <div class="category-card__image-wrap placeholder-img">
+              <img src="https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=600&h=600&q=80" alt="Dining Room Furniture"
+                   onerror="this.style.display='none'">
+            </div>
+            <h3 class="category-card__title">Dining Room</h3>
+          </a>
+
+          <a href="collections.html?cat=bedroom" class="category-card reveal reveal-delay-3">
+            <div class="category-card__image-wrap placeholder-img">
+              <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=600&h=600&q=80" alt="Bedroom Furniture"
+                   onerror="this.style.display='none'">
+            </div>
+            <h3 class="category-card__title">Bedroom</h3>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand Ethos -->
+    <section class="ethos">
+      <div class="container">
+        <div class="ethos__inner">
+          <div class="ethos__image-wrap reveal placeholder-img">
+            <img src="https://images.unsplash.com/photo-1452587925148-ce544e77e70d?auto=format&fit=crop&w=800&h=1000&q=80" alt="Artisan crafting furniture"
+                 onerror="this.style.display='none'">
+          </div>
+          <div class="ethos__content reveal reveal-delay-2">
+            <span class="section__subtitle">Our Philosophy</span>
+            <p class="ethos__quote">"Where sunlight meets craftsmanship, every piece tells a story of the coast."</p>
+            <p class="ethos__text">
+              Born from the rhythm of the sea and the warmth of natural light, our pieces
+              are crafted by artisans who understand that true luxury lies in simplicity.
+              Each creation combines sustainably sourced materials with time-honored
+              techniques, bringing the serenity of coastal living into your home.
+            </p>
+            <a href="story.html" class="btn btn--outline">Our Story</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="section">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__subtitle">New Arrivals</span>
+          <h2>Featured Pieces</h2>
+          <div class="divider"></div>
+        </div>
+
+        <div class="product-grid" style="max-width: 1100px; margin: 0 auto;">
+          <a href="product.html" class="product-card reveal reveal-delay-1">
+            <div class="product-card__image-wrap placeholder-img">
+              <img src="https://images.unsplash.com/photo-1533090481720-856c6e3c1fdc?auto=format&fit=crop&w=800&h=800&q=80" alt="Hand-Carved Coffee Table"
+                   class="product-card__image product-card__image--primary"
+                   onerror="this.style.display='none'">
+              <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=800&h=800&q=80" alt="Coffee table in living room"
+                   class="product-card__image product-card__image--hover"
+                   onerror="this.style.display='none'">
+              <button class="product-card__quick-view">Quick View</button>
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__name">Hand-Carved Coffee Table</p>
+              <p class="product-card__price">$750.00</p>
+            </div>
+          </a>
+
+          <a href="product.html" class="product-card reveal reveal-delay-2">
+            <div class="product-card__image-wrap placeholder-img">
+              <img src="https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?auto=format&fit=crop&w=800&h=800&q=80" alt="Coastal Lounge Chair"
+                   class="product-card__image product-card__image--primary"
+                   onerror="this.style.display='none'">
+              <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&h=800&q=80" alt="Lounge chair in room"
+                   class="product-card__image product-card__image--hover"
+                   onerror="this.style.display='none'">
+              <button class="product-card__quick-view">Quick View</button>
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__name">Coastal Lounge Chair</p>
+              <p class="product-card__price">$1,200.00</p>
+            </div>
+          </a>
+
+          <a href="product.html" class="product-card reveal reveal-delay-3">
+            <div class="product-card__image-wrap placeholder-img">
+              <img src="https://images.unsplash.com/photo-1506439773649-6e0eb8cfb237?auto=format&fit=crop&w=800&h=800&q=80" alt="Driftwood Dining Table"
+                   class="product-card__image product-card__image--primary"
+                   onerror="this.style.display='none'">
+              <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&h=800&q=80" alt="Dining table set"
+                   class="product-card__image product-card__image--hover"
+                   onerror="this.style.display='none'">
+              <button class="product-card__quick-view">Quick View</button>
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__name">Driftwood Dining Table</p>
+              <p class="product-card__price">$2,400.00</p>
+            </div>
+          </a>
+
+          <a href="product.html" class="product-card reveal reveal-delay-4">
+            <div class="product-card__image-wrap placeholder-img">
+              <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=800&h=800&q=80" alt="Sunlit Bed Frame"
+                   class="product-card__image product-card__image--primary"
+                   onerror="this.style.display='none'">
+              <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&h=800&q=80" alt="Bed in bedroom"
+                   class="product-card__image product-card__image--hover"
+                   onerror="this.style.display='none'">
+              <button class="product-card__quick-view">Quick View</button>
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__name">Sunlit Bed Frame</p>
+              <p class="product-card__price">$1,850.00</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <p class="footer__brand">EASHINE</p>
+          <p class="footer__text">
+            Luxury coastal furniture, handcrafted with care.<br>
+            Bathed in light, crafted for life.
+          </p>
+        </div>
+        <div>
+          <h4 class="footer__title">Shop</h4>
+          <ul class="footer__links">
+            <li><a href="collections.html">All Furniture</a></li>
+            <li><a href="collections.html?cat=living-room">Living Room</a></li>
+            <li><a href="collections.html?cat=dining-room">Dining Room</a></li>
+            <li><a href="collections.html?cat=bedroom">Bedroom</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__title">Company</h4>
+          <ul class="footer__links">
+            <li><a href="story.html">Our Story</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="#">Shipping & Returns</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__title">Stay in Touch</h4>
+          <p class="footer__text">Subscribe for exclusive launches and coastal living inspiration.</p>
+          <form class="footer__newsletter" onsubmit="return false;">
+            <input type="email" class="footer__input" placeholder="Your email address" aria-label="Email for newsletter">
+            <button type="submit" class="footer__submit-btn">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2024 EASHINE. All Rights Reserved.</p>
+        <div class="footer__bottom-links">
+          <a href="#">Terms</a>
+          <a href="#">Privacy</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

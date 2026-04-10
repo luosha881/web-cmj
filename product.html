@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Hand-Carved Coffee Table - EASHINE luxury handcrafted coastal furniture">
+  <title>Hand-Carved Coffee Table - EASHINE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header header--solid" id="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo">
+        <img src="EASHINE logo.png" alt="EASHINE" class="header__logo-img">
+        <span class="header__brand">EASHINE</span>
+      </a>
+      <nav class="header__nav">
+        <a href="collections.html" class="header__nav-link is-active">Shop</a>
+        <a href="collections.html" class="header__nav-link">Collections</a>
+        <a href="story.html" class="header__nav-link">Our Story</a>
+        <a href="contact.html" class="header__nav-link">Contact</a>
+      </nav>
+      <div class="header__actions">
+        <button class="header__action-btn" id="searchToggle" aria-label="Search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        </button>
+        <a href="#" class="header__action-btn" aria-label="Account">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </a>
+        <a href="#" class="header__action-btn" aria-label="Cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="header__cart-count">0</span>
+        </a>
+        <button class="header__menu-btn" id="menuToggle" aria-label="Menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu__overlay" id="menuOverlay"></div>
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-menu__close" id="menuClose" aria-label="Close menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+    <nav class="mobile-menu__nav">
+      <a href="collections.html">Shop</a>
+      <a href="collections.html">Collections</a>
+      <a href="story.html">Our Story</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+
+  <!-- Search Overlay -->
+  <div class="search-overlay" id="searchOverlay">
+    <button class="search-overlay__close" id="searchClose" aria-label="Close search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+    <div class="search-overlay__field">
+      <input type="search" class="search-overlay__input" placeholder="Search..." aria-label="Search products">
+    </div>
+  </div>
+
+  <main>
+    <section class="product-detail">
+      <div class="container">
+        <!-- Breadcrumb -->
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span class="breadcrumb__sep">/</span>
+          <a href="collections.html">Collections</a>
+          <span class="breadcrumb__sep">/</span>
+          <span>Hand-Carved Coffee Table</span>
+        </nav>
+
+        <div class="product-detail__layout">
+          <!-- Gallery -->
+          <div class="gallery" id="productGallery">
+            <div class="gallery__main">
+              <div class="gallery__slides" id="gallerySlides">
+                <div class="gallery__slide placeholder-img">
+                  <img src="https://images.unsplash.com/photo-1533090481720-856c6e3c1fdc?auto=format&fit=crop&w=800&h=800&q=80" alt="Hand-Carved Coffee Table - Front View" onerror="this.style.display='none'">
+                </div>
+                <div class="gallery__slide placeholder-img">
+                  <img src="https://images.unsplash.com/photo-1558618666-fcd25c85f82e?auto=format&fit=crop&w=800&h=800&q=80" alt="Wood grain detail" onerror="this.style.display='none'">
+                </div>
+                <div class="gallery__slide placeholder-img">
+                  <img src="https://images.unsplash.com/photo-1449247709967-d4461a6a6103?auto=format&fit=crop&w=800&h=800&q=80" alt="Side view" onerror="this.style.display='none'">
+                </div>
+                <div class="gallery__slide placeholder-img">
+                  <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=800&h=800&q=80" alt="In living room setting" onerror="this.style.display='none'">
+                </div>
+              </div>
+              <button class="gallery__arrow gallery__arrow--prev" id="galleryPrev" aria-label="Previous image">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+              </button>
+              <button class="gallery__arrow gallery__arrow--next" id="galleryNext" aria-label="Next image">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+              </button>
+            </div>
+            <div class="gallery__thumbs" id="galleryThumbs">
+              <button class="gallery__thumb is-active placeholder-img" data-index="0">
+                <img src="https://images.unsplash.com/photo-1533090481720-856c6e3c1fdc?auto=format&fit=crop&w=800&h=800&q=80" alt="Thumbnail 1" onerror="this.style.display='none'">
+              </button>
+              <button class="gallery__thumb placeholder-img" data-index="1">
+                <img src="https://images.unsplash.com/photo-1558618666-fcd25c85f82e?auto=format&fit=crop&w=800&h=800&q=80" alt="Thumbnail 2" onerror="this.style.display='none'">
+              </button>
+              <button class="gallery__thumb placeholder-img" data-index="2">
+                <img src="https://images.unsplash.com/photo-1449247709967-d4461a6a6103?auto=format&fit=crop&w=800&h=800&q=80" alt="Thumbnail 3" onerror="this.style.display='none'">
+              </button>
+              <button class="gallery__thumb placeholder-img" data-index="3">
+                <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=800&h=800&q=80" alt="Thumbnail 4" onerror="this.style.display='none'">
+              </button>
+            </div>
+          </div>
+
+          <!-- Product Info -->
+          <div class="product-info">
+            <h1 class="product-info__name">Hand-Carved Coffee Table</h1>
+            <p class="product-info__price">$750.00</p>
+            <p class="product-info__desc">
+              A masterpiece of coastal craftsmanship, this coffee table features hand-carved
+              detailing inspired by ocean waves. Made from sustainably sourced solid oak,
+              each piece carries the unique marks of its artisan maker.
+            </p>
+
+            <!-- Color -->
+            <div class="product-info__group">
+              <p class="product-info__label">Color: <span id="colorName">Natural Oak</span></p>
+              <div class="swatches" id="colorSwatches">
+                <button class="swatch is-active" data-color="Natural Oak" aria-label="Natural Oak">
+                  <span class="swatch__inner" style="background: #c4a97d;"></span>
+                </button>
+                <button class="swatch" data-color="Warm Walnut" aria-label="Warm Walnut">
+                  <span class="swatch__inner" style="background: #6b4c3b;"></span>
+                </button>
+                <button class="swatch" data-color="Coastal White" aria-label="Coastal White">
+                  <span class="swatch__inner" style="background: #e8e3d8;"></span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Size -->
+            <div class="product-info__group">
+              <p class="product-info__label">Size</p>
+              <div class="sizes" id="sizeSelector">
+                <button class="size-btn is-active">48" x 24"</button>
+                <button class="size-btn">54" x 28"</button>
+                <button class="size-btn">60" x 32"</button>
+              </div>
+            </div>
+
+            <!-- Quantity -->
+            <div class="product-info__group">
+              <p class="product-info__label">Quantity</p>
+              <div class="quantity">
+                <button class="quantity__btn" id="qtyMinus" aria-label="Decrease quantity">&minus;</button>
+                <input type="number" class="quantity__value" id="qtyValue" value="1" min="1" max="10" aria-label="Quantity">
+                <button class="quantity__btn" id="qtyPlus" aria-label="Increase quantity">&plus;</button>
+              </div>
+            </div>
+
+            <!-- Actions -->
+            <div class="product-info__actions">
+              <button class="btn btn--primary btn--large btn--full">Add to Cart</button>
+            </div>
+
+            <!-- Accordion Details -->
+            <div class="accordion" id="productAccordion">
+              <div class="accordion__item">
+                <button class="accordion__trigger" aria-expanded="false">
+                  <span>Dimensions</span>
+                  <svg class="accordion__icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M8 3v10M3 8h10"/></svg>
+                </button>
+                <div class="accordion__content">
+                  <div class="accordion__inner">
+                    <p><strong>Small (48" x 24")</strong><br>
+                    Width: 48" (122 cm) &middot; Depth: 24" (61 cm) &middot; Height: 18" (46 cm)<br>
+                    Weight: 45 lbs (20 kg)</p>
+                    <p style="margin-top:1rem;"><strong>Medium (54" x 28")</strong><br>
+                    Width: 54" (137 cm) &middot; Depth: 28" (71 cm) &middot; Height: 18" (46 cm)<br>
+                    Weight: 52 lbs (24 kg)</p>
+                    <p style="margin-top:1rem;"><strong>Large (60" x 32")</strong><br>
+                    Width: 60" (152 cm) &middot; Depth: 32" (81 cm) &middot; Height: 18" (46 cm)<br>
+                    Weight: 60 lbs (27 kg)</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion__item">
+                <button class="accordion__trigger" aria-expanded="false">
+                  <span>Materials &amp; Care</span>
+                  <svg class="accordion__icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M8 3v10M3 8h10"/></svg>
+                </button>
+                <div class="accordion__content">
+                  <div class="accordion__inner">
+                    <p><strong>Materials</strong><br>
+                    Solid sustainably sourced European oak. Hand-applied natural oil finish.
+                    Each piece displays unique grain patterns and subtle variations inherent
+                    to handcrafted work.</p>
+                    <p style="margin-top:1rem;"><strong>Care</strong><br>
+                    Dust regularly with a soft, dry cloth. Wipe spills immediately.
+                    Apply furniture oil every 6-12 months to maintain the finish.
+                    Avoid direct sunlight and heat sources to prevent warping.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion__item">
+                <button class="accordion__trigger" aria-expanded="false">
+                  <span>Shipping &amp; Returns</span>
+                  <svg class="accordion__icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M8 3v10M3 8h10"/></svg>
+                </button>
+                <div class="accordion__content">
+                  <div class="accordion__inner">
+                    <p>Complimentary white-glove delivery within the continental US.
+                    Each piece is made to order; please allow 6-8 weeks for delivery.
+                    International shipping available upon request.</p>
+                    <p style="margin-top:1rem;">We offer a 14-day return policy.
+                    Items must be in original condition. Custom orders are final sale.
+                    Contact us at <a href="mailto:hello@eashine.com" style="color:var(--sage-green); text-decoration:underline;">hello@eashine.com</a> for return requests.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Related Products -->
+    <section class="related section">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__subtitle">You May Also Like</span>
+          <h2>Related Pieces</h2>
+          <div class="divider"></div>
+        </div>
+        <div class="product-grid" style="max-width: 1100px; margin: 0 auto;">
+          <a href="product.html" class="product-card reveal reveal-delay-1">
+            <div class="product-card__image-wrap placeholder-img">
+              <img src="https://images.unsplash.com/photo-1540574163026-643ea20ade25?auto=format&fit=crop&w=800&h=800&q=80" alt="Rattan Side Table" class="product-card__image product-card__image--primary" onerror="this.style.display='none'">
+              <button class="product-card__quick-view">Quick View</button>
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__name">Rattan Side Table</p>
+              <p class="product-card__price">$380.00</p>
+            </div>
+          </a>
+          <a href="product.html" class="product-card reveal reveal-delay-2">
+            <div class="product-card__image-wrap placeholder-img">
+              <img src="https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?auto=format&fit=crop&w=800&h=800&q=80" alt="Coastal Lounge Chair" class="product-card__image product-card__image--primary" onerror="this.style.display='none'">
+              <button class="product-card__quick-view">Quick View</button>
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__name">Coastal Lounge Chair</p>
+              <p class="product-card__price">$1,200.00</p>
+            </div>
+          </a>
+          <a href="product.html" class="product-card reveal reveal-delay-3">
+            <div class="product-card__image-wrap placeholder-img">
+              <img src="https://images.unsplash.com/photo-1506439773649-6e0eb8cfb237?auto=format&fit=crop&w=800&h=800&q=80" alt="Driftwood Dining Table" class="product-card__image product-card__image--primary" onerror="this.style.display='none'">
+              <button class="product-card__quick-view">Quick View</button>
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__name">Driftwood Dining Table</p>
+              <p class="product-card__price">$2,400.00</p>
+            </div>
+          </a>
+          <a href="product.html" class="product-card reveal reveal-delay-4">
+            <div class="product-card__image-wrap placeholder-img">
+              <img src="https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?auto=format&fit=crop&w=800&h=800&q=80" alt="Walnut Nightstand" class="product-card__image product-card__image--primary" onerror="this.style.display='none'">
+              <button class="product-card__quick-view">Quick View</button>
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__name">Walnut Nightstand</p>
+              <p class="product-card__price">$650.00</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <p class="footer__brand">EASHINE</p>
+          <p class="footer__text">Luxury coastal furniture, handcrafted with care.<br>Bathed in light, crafted for life.</p>
+        </div>
+        <div>
+          <h4 class="footer__title">Shop</h4>
+          <ul class="footer__links">
+            <li><a href="collections.html">All Furniture</a></li>
+            <li><a href="collections.html?cat=living-room">Living Room</a></li>
+            <li><a href="collections.html?cat=dining-room">Dining Room</a></li>
+            <li><a href="collections.html?cat=bedroom">Bedroom</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__title">Company</h4>
+          <ul class="footer__links">
+            <li><a href="story.html">Our Story</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="#">Shipping & Returns</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__title">Stay in Touch</h4>
+          <p class="footer__text">Subscribe for exclusive launches and coastal living inspiration.</p>
+          <form class="footer__newsletter" onsubmit="return false;">
+            <input type="email" class="footer__input" placeholder="Your email address" aria-label="Email for newsletter">
+            <button type="submit" class="footer__submit-btn">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2024 EASHINE. All Rights Reserved.</p>
+        <div class="footer__bottom-links">
+          <a href="#">Terms</a>
+          <a href="#">Privacy</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

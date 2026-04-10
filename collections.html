@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="EASHINE Collections - Browse our curated selection of handcrafted coastal furniture.">
+  <title>Collections - EASHINE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo">
+        <img src="EASHINE logo.png" alt="EASHINE" class="header__logo-img">
+        <span class="header__brand">EASHINE</span>
+      </a>
+      <nav class="header__nav">
+        <a href="collections.html" class="header__nav-link is-active">Shop</a>
+        <a href="collections.html" class="header__nav-link">Collections</a>
+        <a href="story.html" class="header__nav-link">Our Story</a>
+        <a href="contact.html" class="header__nav-link">Contact</a>
+      </nav>
+      <div class="header__actions">
+        <button class="header__action-btn" id="searchToggle" aria-label="Search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        </button>
+        <a href="#" class="header__action-btn" aria-label="Account">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </a>
+        <a href="#" class="header__action-btn" aria-label="Cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="header__cart-count">0</span>
+        </a>
+        <button class="header__menu-btn" id="menuToggle" aria-label="Menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu__overlay" id="menuOverlay"></div>
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-menu__close" id="menuClose" aria-label="Close menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+    <nav class="mobile-menu__nav">
+      <a href="collections.html">Shop</a>
+      <a href="collections.html">Collections</a>
+      <a href="story.html">Our Story</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+
+  <!-- Search Overlay -->
+  <div class="search-overlay" id="searchOverlay">
+    <button class="search-overlay__close" id="searchClose" aria-label="Close search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+    <div class="search-overlay__field">
+      <input type="search" class="search-overlay__input" placeholder="Search..." aria-label="Search products">
+    </div>
+  </div>
+
+  <main>
+    <!-- Page Banner -->
+    <section class="page-banner" style="background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1920&q=80');">
+      <div class="page-banner__overlay"></div>
+      <div class="page-banner__content">
+        <span class="section__subtitle">Browse Our</span>
+        <h1 class="page-banner__title">Collections</h1>
+        <p class="page-banner__desc">Each piece is a testament to the art of slow craftsmanship</p>
+      </div>
+    </section>
+
+    <!-- Collections Layout -->
+    <section class="section">
+      <div class="container">
+        <div class="collections-layout">
+          <!-- Filter Sidebar -->
+          <aside class="filter" id="filterSidebar">
+            <div class="filter__group">
+              <h3 class="filter__title">Category</h3>
+              <button class="filter__option is-active" data-filter="category" data-value="all">All</button>
+              <button class="filter__option" data-filter="category" data-value="living-room">Living Room</button>
+              <button class="filter__option" data-filter="category" data-value="dining-room">Dining Room</button>
+              <button class="filter__option" data-filter="category" data-value="bedroom">Bedroom</button>
+              <button class="filter__option" data-filter="category" data-value="office">Office</button>
+            </div>
+            <div class="filter__group">
+              <h3 class="filter__title">Material</h3>
+              <button class="filter__option is-active" data-filter="material" data-value="all">All</button>
+              <button class="filter__option" data-filter="material" data-value="oak">Oak</button>
+              <button class="filter__option" data-filter="material" data-value="walnut">Walnut</button>
+              <button class="filter__option" data-filter="material" data-value="teak">Teak</button>
+              <button class="filter__option" data-filter="material" data-value="rattan">Rattan</button>
+            </div>
+            <div class="filter__group">
+              <h3 class="filter__title">Price</h3>
+              <button class="filter__option is-active" data-filter="price" data-value="all">All</button>
+              <button class="filter__option" data-filter="price" data-value="under-500">Under $500</button>
+              <button class="filter__option" data-filter="price" data-value="500-1000">$500 - $1,000</button>
+              <button class="filter__option" data-filter="price" data-value="1000-2000">$1,000 - $2,000</button>
+              <button class="filter__option" data-filter="price" data-value="over-2000">$2,000+</button>
+            </div>
+          </aside>
+
+          <!-- Product Grid -->
+          <div>
+            <div class="collections-sort">
+              <span>Sort by</span>
+              <select id="sortSelect">
+                <option value="featured">Featured</option>
+                <option value="price-low">Price: Low to High</option>
+                <option value="price-high">Price: High to Low</option>
+                <option value="newest">Newest</option>
+              </select>
+            </div>
+
+            <div class="product-grid" id="productGrid">
+              <a href="product.html" class="product-card reveal" data-category="living-room" data-material="oak" data-price="750">
+                <div class="product-card__image-wrap placeholder-img">
+                  <img src="https://images.unsplash.com/photo-1533090481720-856c6e3c1fdc?auto=format&fit=crop&w=800&h=800&q=80" alt="Hand-Carved Coffee Table" class="product-card__image product-card__image--primary" onerror="this.style.display='none'">
+                  <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=800&h=800&q=80" alt="" class="product-card__image product-card__image--hover" onerror="this.style.display='none'">
+                  <button class="product-card__quick-view">Quick View</button>
+                </div>
+                <div class="product-card__info">
+                  <p class="product-card__name">Hand-Carved Coffee Table</p>
+                  <p class="product-card__price">$750.00</p>
+                </div>
+              </a>
+
+              <a href="product.html" class="product-card reveal" data-category="living-room" data-material="teak" data-price="1200">
+                <div class="product-card__image-wrap placeholder-img">
+                  <img src="https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?auto=format&fit=crop&w=800&h=800&q=80" alt="Coastal Lounge Chair" class="product-card__image product-card__image--primary" onerror="this.style.display='none'">
+                  <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&h=800&q=80" alt="" class="product-card__image product-card__image--hover" onerror="this.style.display='none'">
+                  <button class="product-card__quick-view">Quick View</button>
+                </div>
+                <div class="product-card__info">
+                  <p class="product-card__name">Coastal Lounge Chair</p>
+                  <p class="product-card__price">$1,200.00</p>
+                </div>
+              </a>
+
+              <a href="product.html" class="product-card reveal" data-category="dining-room" data-material="walnut" data-price="2400">
+                <div class="product-card__image-wrap placeholder-img">
+                  <img src="https://images.unsplash.com/photo-1506439773649-6e0eb8cfb237?auto=format&fit=crop&w=800&h=800&q=80" alt="Driftwood Dining Table" class="product-card__image product-card__image--primary" onerror="this.style.display='none'">
+                  <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&h=800&q=80" alt="" class="product-card__image product-card__image--hover" onerror="this.style.display='none'">
+                  <button class="product-card__quick-view">Quick View</button>
+                </div>
+                <div class="product-card__info">
+                  <p class="product-card__name">Driftwood Dining Table</p>
+                  <p class="product-card__price">$2,400.00</p>
+                </div>
+              </a>
+
+              <a href="product.html" class="product-card reveal" data-category="bedroom" data-material="oak" data-price="1850">
+                <div class="product-card__image-wrap placeholder-img">
+                  <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=800&h=800&q=80" alt="Sunlit Bed Frame" class="product-card__image product-card__image--primary" onerror="this.style.display='none'">
+                  <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&h=800&q=80" alt="" class="product-card__image product-card__image--hover" onerror="this.style.display='none'">
+                  <button class="product-card__quick-view">Quick View</button>
+                </div>
+                <div class="product-card__info">
+                  <p class="product-card__name">Sunlit Bed Frame</p>
+                  <p class="product-card__price">$1,850.00</p>
+                </div>
+              </a>
+
+              <a href="product.html" class="product-card reveal" data-category="dining-room" data-material="oak" data-price="480">
+                <div class="product-card__image-wrap placeholder-img">
+                  <img src="https://images.unsplash.com/photo-1580480055273-228ff5388ef8?auto=format&fit=crop&w=800&h=800&q=80" alt="Woven Dining Chair" class="product-card__image product-card__image--primary" onerror="this.style.display='none'">
+                  <img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=800&h=800&q=80" alt="" class="product-card__image product-card__image--hover" onerror="this.style.display='none'">
+                  <button class="product-card__quick-view">Quick View</button>
+                </div>
+                <div class="product-card__info">
+                  <p class="product-card__name">Woven Dining Chair</p>
+                  <p class="product-card__price">$480.00</p>
+                </div>
+              </a>
+
+              <a href="product.html" class="product-card reveal" data-category="living-room" data-material="rattan" data-price="380">
+                <div class="product-card__image-wrap placeholder-img">
+                  <img src="https://images.unsplash.com/photo-1540574163026-643ea20ade25?auto=format&fit=crop&w=800&h=800&q=80" alt="Rattan Side Table" class="product-card__image product-card__image--primary" onerror="this.style.display='none'">
+                  <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&h=800&q=80" alt="" class="product-card__image product-card__image--hover" onerror="this.style.display='none'">
+                  <button class="product-card__quick-view">Quick View</button>
+                </div>
+                <div class="product-card__info">
+                  <p class="product-card__name">Rattan Side Table</p>
+                  <p class="product-card__price">$380.00</p>
+                </div>
+              </a>
+
+              <a href="product.html" class="product-card reveal" data-category="bedroom" data-material="walnut" data-price="650">
+                <div class="product-card__image-wrap placeholder-img">
+                  <img src="https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?auto=format&fit=crop&w=800&h=800&q=80" alt="Walnut Nightstand" class="product-card__image product-card__image--primary" onerror="this.style.display='none'">
+                  <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=800&h=800&q=80" alt="" class="product-card__image product-card__image--hover" onerror="this.style.display='none'">
+                  <button class="product-card__quick-view">Quick View</button>
+                </div>
+                <div class="product-card__info">
+                  <p class="product-card__name">Walnut Nightstand</p>
+                  <p class="product-card__price">$650.00</p>
+                </div>
+              </a>
+
+              <a href="product.html" class="product-card reveal" data-category="living-room" data-material="teak" data-price="3200">
+                <div class="product-card__image-wrap placeholder-img">
+                  <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=800&h=800&q=80" alt="Coastal Linen Sofa" class="product-card__image product-card__image--primary" onerror="this.style.display='none'">
+                  <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=800&h=800&q=80" alt="" class="product-card__image product-card__image--hover" onerror="this.style.display='none'">
+                  <button class="product-card__quick-view">Quick View</button>
+                </div>
+                <div class="product-card__info">
+                  <p class="product-card__name">Coastal Linen Sofa</p>
+                  <p class="product-card__price">$3,200.00</p>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <p class="footer__brand">EASHINE</p>
+          <p class="footer__text">Luxury coastal furniture, handcrafted with care.<br>Bathed in light, crafted for life.</p>
+        </div>
+        <div>
+          <h4 class="footer__title">Shop</h4>
+          <ul class="footer__links">
+            <li><a href="collections.html">All Furniture</a></li>
+            <li><a href="collections.html?cat=living-room">Living Room</a></li>
+            <li><a href="collections.html?cat=dining-room">Dining Room</a></li>
+            <li><a href="collections.html?cat=bedroom">Bedroom</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__title">Company</h4>
+          <ul class="footer__links">
+            <li><a href="story.html">Our Story</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="#">Shipping & Returns</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__title">Stay in Touch</h4>
+          <p class="footer__text">Subscribe for exclusive launches and coastal living inspiration.</p>
+          <form class="footer__newsletter" onsubmit="return false;">
+            <input type="email" class="footer__input" placeholder="Your email address" aria-label="Email for newsletter">
+            <button type="submit" class="footer__submit-btn">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2024 EASHINE. All Rights Reserved.</p>
+        <div class="footer__bottom-links">
+          <a href="#">Terms</a>
+          <a href="#">Privacy</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
